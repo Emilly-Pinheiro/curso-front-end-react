@@ -9,8 +9,8 @@ O objetivo é registrar a evolução técnica nos fundamentos de desenvolvimento
 
 | Projeto | Tecnologias | Descrição | Link |
 |:--- |:--- |:--- |:--- |
-| **Tecboard** | HTML5, CSS | ... | [Visualizar via GitHub Pages](#) |
-| **Fundamentos Web** | HTML5, CSS | ... | [Visualizar via GitHub Pages](#) |
+| **Tecboard** | HTML5, CSS | ... | [Visualizar via GitHub Pages](https://emilly-pinheiro.github.io/curso-front-end-react/tecboard/) |
+| **Pesquisa Culturama** | HTML5, CSS | ... | [Visualizar via GitHub Pages](https://emilly-pinheiro.github.io/curso-front-end-react/pesquisa-culturama/) |
 
 ---
 
